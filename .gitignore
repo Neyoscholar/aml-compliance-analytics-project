@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+outputs/*.pkl
+outputs/*.joblib
+logs/*.log
+.ipynb_checkpoints/
+outputs/*.csv
+outputs/*.json
